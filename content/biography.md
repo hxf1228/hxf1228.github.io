@@ -42,6 +42,7 @@ description: Education, research experience, awards, and review service of Xufen
 - IEEE Transactions on Neural Networks and Learning Systems
 - IEEE Transactions on Intelligent Transportation Systems
 - Reliability Engineering & System Safety
+- Advanced Engineering Informatics
 - Pattern Recognition
 - Engineering Applications of Artificial Intelligence
 - Knowledge-Based Systems

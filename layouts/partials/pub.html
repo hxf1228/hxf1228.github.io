@@ -1,11 +1,12 @@
+{{ $page := .page }}
 <article class="pub">
-  <h4 class="pub-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
-  {{ partial "pub-authors.html" . }}
-  {{ with .Params.publication }}
+  <h4 class="pub-title"><span class="pub-num">{{ .num }}.</span> <a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h4>
+  {{ partial "pub-authors.html" $page }}
+  {{ with $page.Params.publication }}
     <p class="pub-venue">{{ . | replaceRE `\*([^*]+)\*` "<em>$1</em>" | safeHTML }}</p>
   {{ end }}
   <p class="pub-meta">
-    <span>{{ .Date.Format "2006" }}</span>
-    {{ with .Params.doi }}<a href="https://doi.org/{{ . }}" rel="noopener">DOI</a>{{ end }}
+    <span>{{ $page.Date.Format "2006" }}</span>
+    {{ with $page.Params.doi }}<a href="https://doi.org/{{ . }}" rel="noopener">DOI</a>{{ end }}
   </p>
 </article>

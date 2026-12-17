@@ -11,10 +11,10 @@
 {{- range . -}}{{- if partial "has-corr.html" . -}}{{- $anyCorr = true -}}{{- end -}}{{- end -}}
 {{ with $journals }}
   <h3 class="group-title">Journal Articles <span class="count">{{ len . }}</span></h3>
-  {{ range . }}{{ partial "pub.html" . }}{{ end }}
+  {{ range $i, $p := . }}{{ partial "pub.html" (dict "page" $p "num" (add $i 1)) }}{{ end }}
 {{ end }}
 {{ with $confs }}
   <h3 class="group-title">Conference Papers <span class="count">{{ len . }}</span></h3>
-  {{ range . }}{{ partial "pub.html" . }}{{ end }}
+  {{ range $i, $p := . }}{{ partial "pub.html" (dict "page" $p "num" (add $i 1)) }}{{ end }}
 {{ end }}
 {{ if $anyCorr }}<p class="pub-note"><span class="corr">*</span>Corresponding author</p>{{ end }}

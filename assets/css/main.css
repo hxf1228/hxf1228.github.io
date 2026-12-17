@@ -136,6 +136,7 @@ h2.section-title,
 
 .pub { margin: 0 0 1.15rem; }
 .pub-title { font-size: 1rem; font-weight: 600; margin: 0 0 .2rem; line-height: 1.45; }
+.pub-num { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
 .pub-title a { color: var(--fg); }
 .pub-title a:hover { color: var(--accent); text-decoration: none; }
 .pub-authors { margin: 0; font-size: .9rem; color: var(--muted); }
